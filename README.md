@@ -22,3 +22,6 @@
 - So if you browse 'www.google.com' on your computer, on the backend instead of google.com what is searched is actually :
 - 215.114.85.177:80    ( 80 is the port number for http)
 
+## Why Port number even for local machine 
+
+- Port numbers are required even on a local machine (localhost or 127.0.0.1) because they identify which specific application or process should receive the incoming data, even when that data is not traveling over the internet. While an IP address (or localhost) tells the operating system which computer to send data to, the port number acts as a "door" or "apartment number" within that computer, directing the data to the correct application, such as a web browser, database, or email client.
